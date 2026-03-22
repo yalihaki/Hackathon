@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Accueil - French Alps Data Strategy{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1> French Alps Data Strategy</h1>
+    <p>Optimisation de la performance économique des Alpes françaises</p>
+</div>
+
+<div class="cards">
+    <div class="card">
+        <h3> Dashboard</h3>
+        <p>Visualisation des KPI et performances</p>
+        <a href="/dashboard">Voir →</a>
+    </div>
+    <div class="card">
+        <h3> Analyse</h3>
+        <p>Analyse des tendances et données</p>
+        <a href="/analysis">Voir →</a>
+    </div>
+    <div class="card">
+        <h3> Optimisation</h3>
+        <p>Recommandations stratégiques</p>
+        <a href="/optimization">Voir →</a>
+    </div>
+    <div class="card">
+        <h3> Simulateur</h3>
+        <p>Testez différents scénarios</p>
+        <a href="/simulator">Voir →</a>
+    </div>
+</div>
+
+{% endblock %}
